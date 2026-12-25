@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vector Rush — скачать шутер для Windows и Android</title>
+  <meta name="theme-color" content="#090f17">
+  <meta name="description" content="Vector Rush — бесплатный офлайн-шутер от первого лица. Сражайся с ботами на пяти картах, открывай кейсы и собирай скины. Скачать игру для Windows и Android.">
+  <meta property="og:title" content="Vector Rush — офлайн-шутер для ПК и Android">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:description" content="Пять карт. Три минуты на матч. Успей первым набрать 12 фрагов.">
+  <meta property="og:image" content="images/gameplay.jpg">
+  <link rel="icon" href="images/mark.svg">
+  <link rel="preload" as="image" href="images/cover.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="slashes" viewBox="0 0 49 36" fill="currentColor">
+      <path d="M0 36 15 0h9L9 36zm12.5 0 15-36h9l-15 36z"/><path fill="#f2f7fb" d="M25 36 40 0h9L34 36z"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 14v6h16v-6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M5 3.3A1 1 0 0 1 6.5 2.4L21 11.1a1 1 0 0 1 0 1.8L6.5 21.6A1 1 0 0 1 5 20.7Z"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M1 4 10.2 2.7v8.5H1zm10.7-1.5L23 1v10.2H11.7zM1 12.7h9.2v8.5L1 19.9zm10.7 0H23V23l-11.3-1.6z"/></symbol>
+    <symbol id="android" viewBox="0 0 28 22" fill="currentColor" stroke="none">
+      <path fill-rule="evenodd" d="M.5 19.5a13.6 13.6 0 0 1 6.7-11L4.4 3.6c-.6-1.1.8-1.8 1.4-.8l2.9 5A14 14 0 0 1 19.3 7.8l2.9-5c.6-1 2-.3 1.4.8l-2.8 4.9a13.6 13.6 0 0 1 6.7 11zm7.3-6.9a1.35 1.35 0 1 0 .01 2.7 1.35 1.35 0 0 0-.01-2.7m12.4 0a1.35 1.35 0 1 0 .01 2.7 1.35 1.35 0 0 0-.01-2.7"/>
+    </symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M5 8c4-2 16-1 17 4 0 5-10 7-16 4-4-2-5-5-1-8m0 0 1-5M5 8l5 1"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#game" class="brand" aria-label="Vector Rush, на главную"><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg><span>Vector <b>Rush</b></span></a>
+      <nav id="navigation" aria-label="Меню">
+        <a href="#game" aria-current="location">Об игре</a>
+        <a href="#maps">Карты</a>
+        <a href="#arsenal">Арсенал</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <a class="primary short" href="#download"><svg class="ic" aria-hidden="true"><use href="#down"/></svg>Скачать</a>
+      <button id="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="game" aria-label="Об игре">
+      <div class="background"><img class="key-art" src="images/cover.webp" width="1672" height="941" alt="" fetchpriority="high"><div class="motes"></div></div>
+      <div class="wrap hero">
+        <div class="lead">
+          <div class="eyebrow"><span class="version">Версия 0.5.0</span><i></i>Офлайн-шутер</div>
+          <h1><img src="images/title.svg" width="637" height="222" alt="Vector Rush"></h1>
+          <p>Сражайся с ботами на пяти картах, открывай кейсы и&nbsp;собирай скины для всего арсенала.</p>
+          <div class="actions">
+            <a class="primary get-game" href="#download"><svg class="ic" aria-hidden="true"><use href="#down"/></svg>Скачать игру</a>
+            <a href="trailer.mp4" class="outline" data-movie="trailer"><svg class="ic" aria-hidden="true"><use href="#play"/></svg>Трейлер</a>
+          </div>
+          <div class="platforms"><span><svg class="ic" aria-hidden="true"><use href="#windows"/></svg>Windows</span><span><svg class="ic" aria-hidden="true"><use href="#android"/></svg>Android</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="maps" class="wrap block" aria-labelledby="map-title">
+      <div class="section-title" id="map-title">
+        <h2><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg>Карты</h2>
+        <div class="rule"></div><span aria-live="polite" class="counter"><b>01</b><span>/</span>05</span><div class="arrows"><button class="square prev" type="button" aria-label="Назад по картам" aria-controls="gallery"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button><button class="square next" type="button" aria-label="Вперёд по картам" aria-controls="gallery"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button></div>
+      </div>
+      <div class="gallery-mask">
+        <div id="gallery">
+          <a class="map" href="images/play-0.webp" data-id="0"><img src="images/map-0.webp" width="1000" height="563" loading="lazy" alt=""><span class="number">01</span><span class="map-name"><strong>Касба</strong><small>Песчаные дворы</small></span><svg class="ic" aria-hidden="true"><use href="#expand"/></svg></a>
+          <a class="map" href="images/play-1.webp" data-id="1"><img src="images/map-1.webp" width="1000" height="563" loading="lazy" alt=""><span class="number">02</span><span class="map-name"><strong>Верфь</strong><small>Грузовой порт</small></span><svg class="ic" aria-hidden="true"><use href="#expand"/></svg></a>
+          <a class="map" href="images/play-2.webp" data-id="2"><img src="images/map-2.webp" width="1000" height="563" loading="lazy" alt=""><span class="number">03</span><span class="map-name"><strong>Зенит</strong><small>Полярная станция</small></span><svg class="ic" aria-hidden="true"><use href="#expand"/></svg></a>
+          <a class="map" href="images/play-3.webp" data-id="3"><img src="images/map-3.webp" width="1000" height="563" loading="lazy" alt=""><span class="number">04</span><span class="map-name"><strong>Сектор 9</strong><small>Сумеречный город</small></span><svg class="ic" aria-hidden="true"><use href="#expand"/></svg></a>
+          <a class="map" href="images/play-4.webp" data-id="4"><img src="images/map-4.webp" width="1000" height="563" loading="lazy" alt=""><span class="number">05</span><span class="map-name"><strong>Редут</strong><small>Лесная база</small></span><svg class="ic" aria-hidden="true"><use href="#expand"/></svg></a>
+        </div>
+      </div>
+      <div class="gallery-footer"><div class="ticks" aria-label="Перейти к карте"></div><a href="gameplay.mp4" data-movie="gameplay"><svg class="ic" aria-hidden="true"><use href="#play"/></svg>Смотреть геймплей</a></div>
+    </section>
+    <section id="arsenal" class="wrap block">
+      <div class="section-title">
+        <h2><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg>Арсенал</h2>
+        <div class="rule"></div><span aria-live="polite" class="counter"><b>01</b><span>/</span>17</span><div class="arrows"><button class="square prev" type="button" aria-label="Назад по оружию" aria-controls="model"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button><button class="square next" type="button" aria-label="Вперёд по оружию" aria-controls="model"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button></div>
+      </div>
+      <div class="arsenal">
+        <div class="display" id="model">
+          <span class="finish">Яд / Разлом</span>
+          <img id="fallback" src="images/weapon-0.webp" loading="lazy" width="880" height="495" alt="Vektor 47">
+          <canvas id="gun" tabindex="0" aria-label="3D-модель оружия. Вращай перетаскиванием или стрелками на клавиатуре" hidden></canvas>
+          <span class="hint" hidden><svg class="ic" aria-hidden="true"><use href="#rotate"/></svg>Вращай модель</span>
+        </div>
+        <div class="spec">
+          <span id="kind">Штурмовая винтовка</span>
+          <h3><select id="weapons" aria-label="Выбрать оружие"><option>Vektor 47</option></select></h3>
+          <dl><div><dt>Урон</dt><dd id="power">34</dd></div><div><dt id="cap">Магазин</dt><dd id="ammo">30</dd></div><div><dt id="speed">Выстр. / мин</dt><dd id="rate">556</dd></div></dl>
+          <div class="paint" hidden>
+            <div><label for="pattern">Узор</label><select id="pattern"><option>Разлом</option><option>Соты</option><option>Волна</option><option>Пиксель</option></select></div>
+            <div class="colors" role="group" aria-label="Цвет скина"></div>
+          </div>
+          <p>Выбери три ствола перед матчем. Нож уже в комплекте. Все 64 скина подходят для любого оружия.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="faq">
+      <h2><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg>Вопросы</h2>
+      <div class="faq-list">
+      <details><summary>Как выиграть матч?</summary><div><p>В «Схватке» ты играешь против четырёх ботов. Первый, кто наберёт 12 фрагов, побеждает. Если за три минуты этого никто не сделал, побеждает лидер по фрагам. За победу получаешь 100 коинов.</p></div></details>
+      <details><summary>Можно играть без интернета?</summary><div><p>Да. После скачивания игра полностью работает офлайн. Есть три уровня сложности и пять карт. Соперниками на карте и участниками аукциона управляет игра. Сетевого режима нет.</p></div></details>
+      <details><summary>Как получать кейсы и скины?</summary><div><p>Кейс можно купить за 400 коинов. Prime стоит 700 коинов, открывает восемь расцветок и даёт бесплатный кейс за каждый завершённый матч. На аукционе можно покупать и продавать скины за игровые монеты.</p></div></details>
+      <details><summary>Как управлять на телефоне и ПК?</summary><div><p>На телефоне двигайся стиком слева, поворачивайся свайпом справа и удерживай кнопку с патронами для стрельбы. Меняй оружие касанием слотов внизу. На ПК используй WASD, мышь и клавиши 1–4. Для перезарядки нажми R, для прыжка — пробел.</p></div></details>
+      <details><summary>Сохранится ли прогресс при обновлении?</summary><div><p>Да. На Android установи новый APK поверх старой версии, не удаляя игру. На Windows закрой игру и замени EXE. Профили хранятся на устройстве, прогресс между телефоном и ПК не синхронизируется.</p></div></details>
+      </div>
+    </section>
+    <section id="download">
+      <div class="wrap">
+        <h2><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg>Скачать игру</h2>
+        <p>Версия 0.5.0 · Бесплатно · Без регистрации</p>
+        <div class="files">
+          <a href="files/VectorRush-0.5.0-win64.zip" download><svg class="ic" aria-hidden="true"><use href="#windows"/></svg><span>Windows<small>x64 · ZIP · 968&nbsp;КБ</small></span><svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+          <a href="files/VectorRush-0.5.0.apk" download><svg class="ic" aria-hidden="true"><use href="#android"/></svg><span>Android<small>7.0+ · APK · 2,7&nbsp;МБ</small></span><svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+        <p class="install">На ПК распакуй ZIP и запусти VectorRush.exe. <br>На телефоне открой APK и нажми «Установить».</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#game" class="brand" aria-label="Vector Rush, на главную"><svg class="ic" aria-hidden="true"><use href="#slashes"/></svg><span>Vector <b>Rush</b></span></a><small>© 2026 Vector Rush</small><a href="#game">Наверх <svg class="ic" aria-hidden="true"><use href="#forward"/></svg></a></footer>
+  <dialog id="choose" aria-labelledby="choose-title">
+    <div class="modal-head"><h2 id="choose-title">Скачать игру</h2><button type="button" class="square close" aria-label="Закрыть"><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></div>
+    <div class="choices"></div>
+  </dialog>
+  <dialog id="cinema" aria-labelledby="movie-title">
+    <div class="modal-head"><h2 id="movie-title">Трейлер</h2><button type="button" class="square close" aria-label="Закрыть"><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></div>
+    <video controls playsinline preload="none" aria-label="Видео Vector Rush"></video>
+  </dialog>
+  <dialog id="lightbox" aria-labelledby="map-name">
+    <div class="modal-head"><h2 id="map-name">Карта</h2><button type="button" class="square close" aria-label="Закрыть"><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></div>
+    <img id="screen" width="1280" height="720" alt="">
+    <div class="modal-foot"><span aria-live="polite" class="counter"><b>01</b><span>/</span>05</span><div class="arrows"><button class="square prev" type="button" aria-label="Назад по скриншотам" aria-controls="screen"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button><button class="square next" type="button" aria-label="Вперёд по скриншотам" aria-controls="screen"><svg class="ic" aria-hidden="true"><use href="#forward"/></svg></button></div></div>
+  </dialog>
+</body>
+</html>
