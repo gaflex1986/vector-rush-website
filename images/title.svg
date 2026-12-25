@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 637 222" role="img" aria-label="Vector Rush">
+  <defs>
+    <path id="r" fill-rule="evenodd" d="M0 0H80L93 13V52L80 65H75L96 100H61L42 68H30V100H0ZM30 24V45H60L63 42V27L60 24Z"/>
+  </defs>
+  <g transform="translate(47 1) skewX(-12)" fill="#f5f8fb">
+    <path d="M0 0H33L51 67L70 0H103L69 100H32Z"/>
+    <path d="M107 0H189V24H137V38H181V61H137V76H189V100H107Z"/>
+    <path d="M212 0H289V26H230L226 30V70L230 74H289V100H212L196 84V16Z"/>
+    <path d="M296 0H386V26H356V100H326V26H296Z"/>
+    <path fill-rule="evenodd" d="M408 0H473L489 16V84L473 100H408L392 84V16ZM427 25L423 29V71L427 75H454L458 71V29L454 25Z"/>
+    <use href="#r" x="498"/>
+    <g fill="#bcfa4c" transform="translate(0 110) scale(1.105 1.1)">
+      <use href="#r"/>
+      <path d="M101 0H132V70L136 74H162L166 70V0H197V84L181 100H117L101 84Z"/>
+      <path d="M218 0H298V24H239L235 28V34L239 38H284L298 52V86L284 100H205V76H265L268 73V65L265 62H219L205 48V13Z"/>
+      <path d="M306 0H337V36H370V0H401V100H370V63H337V100H306Z"/>
+    </g>
+  </g>
+</svg>
